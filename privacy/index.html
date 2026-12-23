@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the Daily Brain Twist uploader handles YouTube channel data and Google authorization.">
+  <title>Privacy Policy · Daily Brain Twist</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Daily Brain Twist</a>
+    <nav aria-label="Main navigation">
+      <a href="/privacy/" aria-current="page">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective December 23, 2026</p>
+
+    <h2>What the uploader accesses</h2>
+    <p>When the channel owner grants permission, the Daily Brain Twist uploader uses Google OAuth and the YouTube Data API to read the channel’s title, identifier, and upload metadata. Upload metadata can include video identifiers, titles, tags, visibility, processing status, and scheduled publication times.</p>
+
+    <h2>How the uploader uses the data</h2>
+    <p>The uploader uses these details to confirm the selected channel, check for an existing video or schedule, avoid duplicate puzzles, and verify that new Shorts are scheduled at the intended time. It sends the video files and their publication settings to YouTube. Access is limited to running the Daily Brain Twist publishing workflow.</p>
+
+    <h2>Storage and service providers</h2>
+    <p>Google handles account sign-in and issues authorization tokens. The channel owner stores the refresh credential in a local file and in an encrypted GitHub Actions secret. GitHub Actions uses the credential during scheduled runs and removes the temporary credential file when the job ends. GitHub retains operational logs, such as dates checked, successful uploads, or errors, according to the repository’s retention settings.</p>
+    <p>Google and GitHub process data as needed to provide YouTube, authorization, site hosting, and workflow services. Their privacy policies describe their own practices.</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+      <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></li>
+    </ul>
+
+    <h2>Revoke access or remove stored credentials</h2>
+    <p>The channel owner can revoke access from the <a href="https://myaccount.google.com/connections">Google Account connections page</a>. To remove the stored credentials, the owner can delete the local credential file and remove the credential secret from GitHub. YouTube Studio manages videos that have already been uploaded.</p>
+
+    <h2>Contact</h2>
+    <p>Send privacy questions to the support email displayed on the Daily Brain Twist Google consent screen.</p>
+  </main>
+</body>
+</html>
